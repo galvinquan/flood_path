@@ -22,3 +22,9 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Python / du lieu ban do nang
+__pycache__/
+backend/cache/
+backend/hanoi_tiles/
+backend/hanoi_full.graphml
