@@ -31,7 +31,7 @@ flood_path/
 ├── HUONG_DAN.md               File này
 ├── TOMTAT_FLOODPATH.md        Giải thích toàn bộ project: ý tưởng, kết quả, lỗi đã biết
 ├── Phần 3 AI nhập môn.md      Bản thiết kế ban đầu (một số chỗ khác với code)
-├── README.md                  File mẫu có sẵn của Vite, bỏ qua được
+├── README.md                  Giới thiệu ngắn về project
 │
 ├── backend/                   ── PHẦN TÍNH TOÁN ──
 │   ├── main.py                Mở server, nhận yêu cầu từ web

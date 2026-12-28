@@ -1,16 +1,29 @@
-# React + Vite
+# FloodPath
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Web tìm đường ở Hà Nội khi có ngập. Chọn điểm đi, điểm đến, loại xe và các điểm ngập trên bản đồ, FloodPath sẽ tìm tuyến cân bằng giữa quãng đường và mức ngập.
 
-Currently, two official plugins are available:
+> Đây là bản thử nghiệm phục vụ học tập. Dữ liệu ngập do người dùng nhập, **không dùng để dẫn đường thật khi có ngập**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Bắt đầu từ đâu
 
-## React Compiler
+| Muốn | Đọc file |
+|---|---|
+| **Cài và chạy web** (cho người mới) | [HUONG_DAN.md](HUONG_DAN.md) |
+| Hiểu ý tưởng, kết quả, lỗi đã biết | [TOMTAT_FLOODPATH.md](TOMTAT_FLOODPATH.md) |
+| Xem bản thiết kế ban đầu | [Phần 3 AI nhập môn.md](<Phần 3 AI nhập môn.md>) |
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tính năng chính
 
-## Expanding the ESLint configuration
+- Tìm đường bằng A\* và Weighted A\*, so sánh hai kết quả trên cùng bản đồ.
+- Chi phí đường đi phụ thuộc độ ngập và khả năng lội nước của từng loại xe.
+- Mực nước dâng hoặc rút theo thời gian.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Công nghệ
+
+- **Giao diện:** React, Vite, Leaflet
+- **Backend:** Python, FastAPI
+- **Bản đồ:** OpenStreetMap, OSMnx, NetworkX
+
+## Lưu ý về bản đồ
+
+File bản đồ toàn Hà Nội `backend/hanoi_full.graphml` (169 MB) không có trong repo vì vượt giới hạn của GitHub. Cách lấy file, hoặc chạy tạm bằng bản đồ nhỏ, có trong [HUONG_DAN.md](HUONG_DAN.md).
